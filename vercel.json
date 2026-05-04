@@ -1,0 +1,44 @@
+{
+  "name": "projects-it",
+  "version": 2,
+  "public": true,
+  "buildCommand": "",
+  "outputDirectory": ".",
+  "framework": "static",
+  "regions": ["bru"],
+  "env": {
+    "VERCEL_ENV": {
+      "description": "Ambiente de deployment"
+    }
+  },
+  "github": {
+    "enabled": true,
+    "silent": false
+  },
+  "redirects": [],
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/.*",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "max-age=3600, must-revalidate"
+        },
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "SAMEORIGIN"
+        }
+      ]
+    }
+  ]
+}
