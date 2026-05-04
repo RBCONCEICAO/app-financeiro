@@ -1,0 +1,27 @@
+{
+  "name": "projects-it",
+  "version": "1.0.0",
+  "description": "Um portal moderno para gerenciamento de projetos de desenvolvimento",
+  "main": "index.html",
+  "scripts": {
+    "start": "open index.html",
+    "dev": "python -m http.server 8000"
+  },
+  "keywords": [
+    "projects",
+    "management",
+    "web",
+    "development",
+    "portfolio"
+  ],
+  "author": "Robson Conceição <albardao@gmail.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/RBCONCEICAO/app-financeiro.git"
+  },
+  "homepage": "https://github.com/RBCONCEICAO/app-financeiro#readme",
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
